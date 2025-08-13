@@ -1,0 +1,27 @@
+body{font-family:'Segoe UI',Arial,sans-serif;margin:0;background:#F5FAFF}
+.wrapper{max-width:1080px;margin:2rem auto;padding:2.4rem;background:#fff;border-radius:15px;box-shadow:0 4px 24px rgba(36,133,221,0.13)}
+header.logo-bar{display:flex;align-items:center;gap:.9rem;margin-bottom:1.4rem;border-bottom:1px solid #bbc7d7;padding-bottom:16px}
+header.logo-bar svg{height:50px;width:50px}
+nav{margin:1rem 0;display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+nav button{background:#0781f4;color:#fff;border:none;border-radius:6px;font-size:1rem;padding:.6em 1.2em;cursor:pointer;transition:background .15s}
+nav button:hover:not([disabled]){background:#0053b8}
+table{width:100%;border-collapse:collapse;margin-top:25px;background:#f8fafc;box-shadow:0 1px 8px #e9f2fe;border-radius:16px;overflow:hidden}
+th,td{border:1px solid #e9e9ef;padding:.7rem;text-align:left}
+th{background:#e9f2fd}
+.icon-btn{background:none;border:none;cursor:pointer;font-size:1.1em;margin-left:8px}
+.icon-btn.edit{color:#0a7dff}.icon-btn.del{color:#d62828}
+.err{color:#d62828;margin-top:.6rem}.msg{color:#16833c;margin-top:.7rem}
+footer{margin-top:2rem;text-align:center;font-size:.93rem;color:#5c7497}
+.card-list{display:flex;flex-wrap:wrap;gap:16px;margin-top:1.6rem}
+.student-card{background:#f8fbff;border-left:5px solid #0781f4;border-radius:10px;box-shadow:0 2px 8px #e3eeff;padding:1rem 1.3rem;width:320px;min-width:230px;display:flex;flex-direction:column;gap:4px;position:relative}
+.badge{padding:2px 8px;border-radius:7px;font-size:.78rem;font-weight:600;margin-left:4px}
+.badge.red{background:#ffe3e3;color:#c91818}.badge.orange{background:#fff1d6;color:#d17a00}
+.badge.green{background:#e6ffe8;color:#117d2c}
+.modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;z-index:999}
+.modal-box{background:#fff;padding:1.4rem 1.6rem;border-radius:12px;min-width:320px;box-shadow:0 6px 24px rgba(0,0,0,.15)}
+form.modern{background:#f5fafd;border-radius:8px;padding:1.4rem 1.1rem;box-shadow:0 1px 16px #e7eef5;max-width:520px;margin-top:.4rem}
+form.modern label{display:block;margin-bottom:6px;font-weight:500;color:#2b6aa1}
+form.modern input,form.modern select{width:100%;margin-bottom:13px;border:1px solid #cadbe7;border-radius:6px;padding:9px;font-size:1rem}
+form.modern input:focus,form.modern select:focus{outline:none;border:1.5px solid #0781f4;background:#eef7fe}
+form.modern button{border-radius:6px;background:#0781f4;color:#fff;font-size:1.05rem;padding:.7em 1.1em;border:none;cursor:pointer}
+@media(max-width:800px){.card-list{flex-direction:column}.wrapper{padding:1.3rem}}
