@@ -1,0 +1,54 @@
+{
+  "name": "ironfit-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "IronFit Gym Management Desktop App (Electron + React)",
+  "main": "electron/main.js",
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "dev": "concurrently -k -r \"vite\" \"wait-on tcp:5173 && cross-env VITE_DEV=1 electron .\"",
+    "start": "electron .",
+    "build:react": "vite build",
+    "build": "npm run build:react && electron-builder"
+  },
+  "build": {
+    "appId": "com.ironfit.desktop",
+    "files": [
+      "dist/**",
+      "electron/**",
+      "package.json"
+    ],
+    "extraMetadata": {
+      "main": "electron/main.js"
+    },
+    "directories": {
+      "buildResources": "build"
+    },
+    "linux": {
+      "target": ["AppImage"],
+      "category": "Utility"
+    },
+    "win": {
+      "target": ["nsis"]
+    },
+    "mac": {
+      "target": ["dmg"],
+      "category": "public.app-category.productivity"
+    }
+  },
+  "dependencies": {
+    "cross-env": "^7.0.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^8.2.2",
+    "electron": "^30.0.9",
+    "electron-builder": "^24.13.3",
+    "vite": "^5.3.4",
+    "wait-on": "^7.2.0"
+  }
+}
